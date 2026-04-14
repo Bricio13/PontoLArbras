@@ -1,0 +1,6 @@
+{
+  "name": "PontoPro",
+  "description": "Sistema profissional de controle de ponto eletrônico com gestão de funcionários, jornadas e relatórios.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
